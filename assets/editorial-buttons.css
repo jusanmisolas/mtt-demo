@@ -1,0 +1,40 @@
+
+:root{--button-height:44px;--button-radius:3px;--button-padding:14px;--button-border:#b8b8b8;--button-hover:#eeeeee}
+:where(button,a,input):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+body .utility-control,body .load-more,body .search-redo,body .card .share,body .hero .share,body .hero .read,
+body .spotlight-controls button,body dialog button,body .share-actions a,
+body .reader .story-tools button,body .reader .story-tools a{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;
+ min-height:var(--button-height);padding:7px var(--button-padding);
+ border:1px solid var(--button-border);border-radius:var(--button-radius);
+ color:var(--ink);background:transparent;text-decoration:none;
+ font:650 .875rem/1.2 system-ui,sans-serif;white-space:normal;text-align:center
+}
+body .load-more{display:flex}
+body .utility-control{border-color:transparent;min-width:44px;padding-inline:8px}
+body .hero .read,body .load-more,body dialog button[type="submit"]{
+ border-color:var(--accent);background:var(--accent);color:white
+}
+body .hero .read{background:#ffffff;border-color:#ffffff;color:#111111;margin-right:9px}
+body .hero .share{border-color:#b8b8b8;color:#ffffff}
+body #menu-box .menu-sections button{
+ justify-content:flex-start;min-height:48px;padding-inline:8px;border-radius:0;border-width:1px 0 0;
+ border-color:#d4d4d4;color:var(--ink);font:650 .875rem/1.2 system-ui,sans-serif
+}
+body #menu-box [data-close]{border-color:var(--button-border);padding-inline:var(--button-padding)}
+body .utility-control:hover,body .search-redo:hover,body .card .share:hover,body .spotlight-controls button:not(:disabled):hover,
+body dialog button:not([type="submit"]):hover,body .share-actions a:hover,body .reader .story-tools button:hover,body .reader .story-tools a:hover{
+ background:var(--button-hover);border-color:var(--accent);color:var(--accent);text-decoration:none
+}
+body .hero .share:hover{background:#333333;border-color:#fff;color:white}
+body .hero .read:hover{background:#eeeeee;border-color:#eeeeee;color:#111111;text-decoration:none}
+body .load-more:hover,body dialog button[type="submit"]:hover{background:#333333;border-color:#333333;color:white}
+body button:disabled{opacity:.5;cursor:default}
+body .hero :is(.share,.read):focus-visible{outline-color:#fff}
+
+body .reader .story-tools button,body .reader .story-tools a{width:44px;height:44px;flex:0 0 44px;padding:0;border-radius:50%}
+.story-tools svg{width:20px;height:20px;display:block}
+
+.story-share-group{display:flex;align-items:center;gap:6px}
+.story-share-group+.story-share-group{border-left:1px solid var(--line);padding-left:12px}
+@media(max-width:410px){.story-share-group+.story-share-group{padding-left:7px}.article-shell .story-tools{column-gap:7px}}

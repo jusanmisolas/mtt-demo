@@ -1,0 +1,17 @@
+
+.footer-social{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.footer-social a,.footer-social .pending-social{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:4px}
+.footer-social a:hover{background:#333333}
+.footer-social a:focus-visible{outline:2px solid #e0e0e0;outline-offset:1px}
+.footer-social .pending-social{opacity:.65}
+.footer-social .social-icon{display:block;width:32px;height:32px;background-image:url(social-icons.webp);background-repeat:no-repeat;background-position:var(--icon-x) -13px;mix-blend-mode:screen}
+.footer-social-article{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+
+.footer{background:#000000;color:#ffffff;border-top:1px solid #373737}
+.footer .footer-inner{padding-block:8px;align-items:start}
+.footer .footer-brand{margin-bottom:12px}
+.footer .footer-inner h2{font-size:24px;line-height:1.1}
+.footer .footer-bottom{border-top-color:#373737}
+.footer .footer-bottom small,.footer-social-article small{color:#e0e0e0}
+.footer .footer-social{margin-inline-start:-8px}
+@media(max-width:680px){.footer .footer-inner{row-gap:24px}.footer-social-article{row-gap:16px}}
