@@ -1,0 +1,80 @@
+:root {
+  --type-cover: clamp(2.125rem, 4.1vw, 4rem);
+  --type-section: clamp(2rem, 3.25vw, 3rem);
+  --type-card: clamp(1.25rem, 1.8vw, 1.75rem);
+  --type-feature: clamp(1.5rem, 2.45vw, 2.25rem);
+  --type-article: clamp(2rem, 3.55vw, 2.875rem);
+  --type-body: clamp(1.0625rem, 1.35vw, 1.25rem);
+}
+
+body .hero h2 {
+  font-size: var(--type-cover);
+  line-height: 1.06;
+  letter-spacing: -.04em;
+}
+
+body :is(.home-section-heading, .section-head, .front-rail, .magazine-collection, .magazine-carousel) h2 {
+  font-size: var(--type-section);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+}
+
+body :is(.section-story, .collection-story, .spotlight-story, .grid .card, .read-next) h3 {
+  font-size: var(--type-card);
+  line-height: 1.3;
+  letter-spacing: -.025em;
+}
+
+body .section-featured .section-story:first-child h3 {
+  font-size: var(--type-feature);
+  line-height: 1.2;
+}
+
+body .section-featured .section-story:not(:first-child) h3 {
+  font-size: var(--type-card);
+  line-height: 1.3;
+}
+
+body :is(.site-sections a, .utility-control, .section-more a) {
+  font-size: clamp(.8125rem, 1.05vw, .9375rem);
+  line-height: 1.2;
+  letter-spacing: .055em;
+}
+
+body :is(.section-story, .collection-story, .spotlight-story, .grid .card, .reader-header) .eyebrow {
+  font-size: .8125rem;
+  line-height: 1.25;
+  letter-spacing: .1em;
+}
+
+body .article-shell .reader-header h1 {
+  font-size: var(--type-article);
+  line-height: 1.2;
+  letter-spacing: -.035em;
+  max-width: 34ch;
+}
+
+body .article-shell .reader-header .story-meta {
+  font-size: .9375rem;
+  line-height: 1.45;
+}
+
+body .article-shell .story-deck {
+  font-size: var(--type-body);
+  line-height: 1.55;
+}
+
+body .article-shell .article-body {
+  font-size: var(--type-body);
+  line-height: 1.72;
+}
+
+body .article-shell .article-body h2 {
+  font-size: clamp(1.625rem, 2.55vw, 2.375rem);
+  line-height: 1.15;
+}
+
+body .article-shell .article-body h3 {
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+  line-height: 1.32;
+}
