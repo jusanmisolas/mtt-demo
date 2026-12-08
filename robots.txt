@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manila-trend-tracker.jusanmisolas.chatgpt.site/sitemap.xml
